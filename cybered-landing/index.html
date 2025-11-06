@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Авторский мини-курс Егора Зайцева — Обход антивирусов | CyberED</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="scanline" aria-hidden="true"></div>
+
+    <header class="hero" id="hero">
+      <div class="hero__terminal" aria-hidden="true">
+        <div class="hero__code-line">$ initializing cybered.expert_series...</div>
+        <div class="hero__code-line">$ loading evasive_payloads.module</div>
+        <div class="hero__code-line">$ AMSI bypass: status &lt;ready&gt;</div>
+        <div class="hero__code-line">$ engage &gt;_</div>
+      </div>
+
+      <div class="container">
+        <div class="hero__tag">CyberED Expert Series</div>
+        <h1 class="hero__title glitch" data-text="Авторский мини-курс Егора Зайцева">
+          <span>Авторский мини-курс Егора Зайцева</span>
+        </h1>
+        <p class="hero__subtitle">Обход антивирусов и защита от обнаружения</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#cta">Пройти курс</a>
+          <a class="btn btn--ghost" href="#program">Подробнее о программе</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section section--about reveal" id="about">
+        <div class="container section__grid">
+          <div class="section__content">
+            <h2 class="section__title">О курсе</h2>
+            <p class="section__lead">
+              Практическое обучение по обходу антивирусов и защите от детектирования.
+              Асинхронный формат, доступ на 6 месяцев, электронный сертификат и удостоверение
+              о повышении квалификации.
+            </p>
+            <div class="feature-list">
+              <div class="feature-card">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 48l18-32 12 20 6-10 12 22" /></svg>
+                <span>Практика</span>
+              </div>
+              <div class="feature-card">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 14h32v36H16z" /><path d="M24 22h16M24 30h16M24 38h10" /></svg>
+                <span>Сертификат</span>
+              </div>
+              <div class="feature-card">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 16h20v32H22z" /><path d="M18 20h4M18 44h4M42 20h4M42 44h4" /></svg>
+                <span>Доступ 6 месяцев</span>
+              </div>
+            </div>
+          </div>
+          <div class="section__visual">
+            <div class="terminal-window">
+              <div class="terminal-window__header">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="terminal-window__body">
+                <pre>
+&gt; connect red_team@lab
+auth bypass/credentials --mode stealth
+load module evasive_payloads
+execute --am si-bypass
+[OK] static evasion stack ready
+[OK] dynamic evasion stack ready
+payload status: undetected
+                </pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--author reveal" id="author">
+        <div class="container section__grid section__grid--author">
+          <div class="author__portrait" aria-hidden="true">
+            <div class="author__halo"></div>
+            <div class="author__shape"></div>
+          </div>
+          <div class="section__content">
+            <h2 class="section__title">Об авторе</h2>
+            <p class="section__lead">
+              Егор Зайцев — эксперт offensive-направления, Red Team-инженер, преподаватель CyberED.
+              Более 8 лет опыта противодействия корпоративной обороне и разработки evasive-инструментов.
+            </p>
+            <p class="section__text">
+              Исследует технику обхода антивирусных движков, C2-коммуникации и скрытые каналы доставки.
+              Под руководством Егора вы освоите современные практики, необходимые для Middle–Middle+ специалистов.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--program reveal" id="program">
+        <div class="container">
+          <h2 class="section__title">Что входит в программу</h2>
+          <div class="program__grid">
+            <article class="program-card">
+              <h3>Обход статического анализа</h3>
+              <p>Анализ сигнатур, полиморфизм, упаковщики и перехват цепочек сканирования.</p>
+            </article>
+            <article class="program-card">
+              <h3>Обход динамического анализа</h3>
+              <p>Анти-песочницы, детектирование динамических хуков, эмуляция пользовательских действий.</p>
+            </article>
+            <article class="program-card">
+              <h3>Обход AMSI</h3>
+              <p>Практические техники AMSI bypass, шифрование команд и инжекция в доверенные процессы.</p>
+            </article>
+            <article class="program-card">
+              <h3>Безфайловое исполнение нагрузок</h3>
+              <p>Техники memory-only payloads, reflective DLL injection и работа с LOLBins.</p>
+            </article>
+            <article class="program-card">
+              <h3>Использование C2 и скрытых каналов</h3>
+              <p>Оптимизация Beacon-профилей, туннелирование трафика, уклонение от IDS/IPS.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--polygon reveal" id="polygon">
+        <div class="container section__grid section__grid--polygon">
+          <div class="section__content">
+            <h2 class="section__title">Киберполигон</h2>
+            <p class="section__lead">
+              Практика на киберполигоне — симуляция корпоративной инфраструктуры: внешний периметр, DMZ, внутренняя сеть.
+            </p>
+            <p class="section__text">
+              Выполняйте задания в реалистичной среде боевых сценариев, от разведки и установления foothold до скрытной эксфильтрации.
+            </p>
+          </div>
+          <div class="polygon__visual">
+            <div class="network-map">
+              <div class="network-map__node network-map__node--core">Core</div>
+              <div class="network-map__node">DMZ</div>
+              <div class="network-map__node">Perimeter</div>
+              <div class="network-map__node">C2 Hub</div>
+              <div class="network-map__node">SOC Blindspot</div>
+              <svg class="network-map__mesh" viewBox="0 0 400 400" preserveAspectRatio="none">
+                <polyline points="60,60 200,40 340,80 300,200 220,320 80,300 60,60" />
+                <polyline points="120,140 280,100 320,200 240,280 140,260 120,140" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--requirements reveal" id="requirements">
+        <div class="container section__grid">
+          <div class="section__content">
+            <h2 class="section__title">Требования к слушателям</h2>
+            <ul class="requirements-list">
+              <li class="requirements-list__item type-line">Опыт программирования</li>
+              <li class="requirements-list__item type-line">Знание сетей TCP/IP</li>
+              <li class="requirements-list__item type-line">Владение Linux/Windows CLI</li>
+              <li class="requirements-list__item type-line">Использование VPN</li>
+              <li class="requirements-list__item type-line">Навык чтения техдокументации</li>
+            </ul>
+          </div>
+          <div class="section__visual">
+            <div class="hud-panel">
+              <div class="hud-panel__scan"></div>
+              <div class="hud-panel__grid"></div>
+              <div class="hud-panel__status">ACCESS LEVEL: ADVANCED</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tech reveal" id="tech">
+        <div class="container">
+          <h2 class="section__title">Минимальные системные требования</h2>
+          <div class="tech-grid">
+            <div class="tech-card pulse">
+              <span>16 ГБ ОЗУ</span>
+            </div>
+            <div class="tech-card pulse">
+              <span>8-ядерный CPU</span>
+            </div>
+            <div class="tech-card pulse">
+              <span>SSD 256 ГБ</span>
+            </div>
+            <div class="tech-card pulse">
+              <span>Kali Linux / Windows 10 / macOS</span>
+            </div>
+            <div class="tech-card pulse">
+              <span>VMWare</span>
+            </div>
+            <div class="tech-card pulse">
+              <span>Второй монитор</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--cta reveal" id="cta">
+        <div class="container cta__content">
+          <h2 class="cta__title">Начните обучение сегодня</h2>
+          <p class="cta__subtitle">
+            Станьте экспертом в обходе антивирусов и защите от детектирования.
+          </p>
+          <div class="cta__actions">
+            <a class="btn btn--primary" href="#">Пройти курс</a>
+            <a class="btn btn--ghost" href="#">Перейти на полный курс “Пентестер” (-10%)</a>
+          </div>
+        </div>
+        <div class="code-rain" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <span>© CyberED, 2025</span>
+        <span>Secure Offensive Training Environment</span>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
